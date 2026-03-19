@@ -1,0 +1,24 @@
+@tailwind base; 
+@tailwind components; 
+@tailwind utilities; 
+ 
+@layer base { 
+  body { 
+    @apply antialiased; 
+  } 
+} 
+ 
+@layer components { 
+  .dark-calendar { 
+    @apply bg-gray-900 text-white; 
+  } 
+  .dark-calendar .rbc-off-range-bg { 
+    @apply bg-gray-800; 
+  } 
+  .dark-calendar .rbc-today { 
+    @apply bg-gray-800; 
+  } 
+  .dark-calendar .rbc-header { 
+    @apply bg-gray-800 text-gray-300; 
+  } 
+} 
